@@ -3,7 +3,8 @@ import Test02 from './Test02.vue';
 
 
 const onGreet = (name) => {
-    alert('你好, ' + name)
+    if(!name) return;
+    alert('你好, ' + name);
 }
 
 const onRemove = name => alert('移除, ' + name)
